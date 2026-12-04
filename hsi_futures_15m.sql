@@ -1,5 +1,5 @@
 -- 恒生指數期貨 (HSI Futures) 每 15 分鐘 K 線與技術指標檢查 SQL 檔
--- 生成時間 (HKT): 2026-12-04 18:23:47
+-- 生成時間 (HKT): 2026-12-04 21:15:15
 
 BEGIN TRANSACTION;
 CREATE TABLE "intervals_15m_indicators" (
