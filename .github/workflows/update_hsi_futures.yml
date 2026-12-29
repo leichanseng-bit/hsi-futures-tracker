@@ -44,12 +44,15 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: 3. 安裝中文字型、無頭瀏覽器與 Python 套件 (支援 15 日缺漏自動補回)
+      - name: 3. 安裝 Chrome 與 Chromedriver (支援 15 日缺漏自動補回與瀏覽器退回)
+        uses: browser-actions/setup-chrome@v1
+
+      - name: 3b. 安裝中文字型與 Python 套件 (含 curl_cffi)
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-cjk chromium-browser chromium-chromedriver || true
+          sudo apt-get install -y -qq fonts-noto-cjk || true
           python -m pip install --upgrade pip
-          pip install requests pandas numpy beautifulsoup4 lxml matplotlib selenium
+          pip install requests curl_cffi pandas numpy beautifulsoup4 lxml matplotlib selenium
 
       - name: 4. 執行恒指期貨數據擷取、殘缺日自動補齊、資料庫更新與圖表繪製
         env:
