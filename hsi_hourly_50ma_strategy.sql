@@ -1,5 +1,5 @@
 -- 恒生指數期貨 (HSI Futures) 小時圖 50MA ±2.5%～±10% 四注買賣策略與累計回報統計 SQL 檢查檔
--- 生成時間 (HKT): 2026-12-29 17:24:40
+-- 生成時間 (HKT): 2026-12-29 20:10:58
 
 BEGIN TRANSACTION;
 CREATE TABLE "hourly_50ma_daily_summary" (
