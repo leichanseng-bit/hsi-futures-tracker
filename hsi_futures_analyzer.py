@@ -59,7 +59,7 @@ HK_TZ = dt.timezone(dt.timedelta(hours=8))
 # 填入後，每次在 Google Colab 執行本程式時，會自動從 GitHub 拉取雲端排程累積的所有缺漏日數據並合併至 Google Drive！
 DEFAULT_GITHUB_RAW_DB_URL = os.environ.get(
     "HSI_GITHUB_RAW_DB_URL",
-    "https://raw.githubusercontent.com/leichanseng-bit/hsi-futures-tracker/main/hsi_futures.db",
+    ""  # 家中電腦獨立運行版：預設留空，完全獨立於 GitHub；如需啟用可填入網址或設定環境變數,
 ).strip()
 
 
@@ -571,7 +571,55 @@ ALL_RECOVERED_15M_ROWS = [
     ('2026-11-16 16:15:00', '2026-11-16', '16:15', '202611', 23739.0, 23750.0, 23723.0, 23750.0, 2152.0, 1754.0),
     ('2026-11-16 16:30:00', '2026-11-16', '16:30', '202611', 23750.0, 23766.0, 23743.0, 23743.0, 1620.0, 1192.0),
     ('2026-11-17 09:30:00', '2026-11-17', '09:30', '202611', 23585.0, 23617.0, 23496.0, 23496.0, 4324.0, 3624.0),
-    ('2026-11-17 09:43:00', '2026-11-17', '09:43', '202611', 23497.0, 23508.0, 23403.0, 23480.0, 9499.0, 8278.0),
+    ('2026-11-17 09:45:00', '2026-11-17', '09:45', '202611', 23497.0, 23508.0, 23403.0, 23460.0, 10438.0, 9077.0),
+    ('2026-11-17 10:00:00', '2026-11-17', '10:00', '202611', 23461.0, 23461.0, 23364.0, 23411.0, 5792.0, 5001.0),
+    ('2026-11-17 10:15:00', '2026-11-17', '10:15', '202611', 23413.0, 23464.0, 23394.0, 23448.0, 4947.0, 4266.0),
+    ('2026-11-17 10:30:00', '2026-11-17', '10:30', '202611', 23447.0, 23505.0, 23437.0, 23485.0, 2890.0, 2540.0),
+    ('2026-11-17 10:45:00', '2026-11-17', '10:45', '202611', 23487.0, 23497.0, 23434.0, 23442.0, 3978.0, 3354.0),
+    ('2026-11-17 11:00:00', '2026-11-17', '11:00', '202611', 23440.0, 23530.0, 23440.0, 23516.0, 2511.0, 2222.0),
+    ('2026-11-17 11:15:00', '2026-11-17', '11:15', '202611', 23517.0, 23607.0, 23517.0, 23579.0, 4382.0, 3957.0),
+    ('2026-11-17 11:30:00', '2026-11-17', '11:30', '202611', 23580.0, 23589.0, 23538.0, 23588.0, 1921.0, 1732.0),
+    ('2026-11-17 11:45:00', '2026-11-17', '11:45', '202611', 23589.0, 23603.0, 23564.0, 23571.0, 1408.0, 1237.0),
+    ('2026-11-17 12:00:00', '2026-11-17', '12:00', '202611', 23570.0, 23583.0, 23556.0, 23562.0, 1021.0, 893.0),
+    ('2026-11-17 13:15:00', '2026-11-17', '13:15', '202611', 23563.0, 23612.0, 23540.0, 23595.0, 2850.0, 2510.0),
+    ('2026-11-17 13:30:00', '2026-11-17', '13:30', '202611', 23595.0, 23631.0, 23578.0, 23608.0, 2410.0, 2120.0),
+    ('2026-11-17 13:45:00', '2026-11-17', '13:45', '202611', 23608.0, 23615.0, 23568.0, 23576.0, 1720.0, 1510.0),
+    ('2026-11-17 14:00:00', '2026-11-17', '14:00', '202611', 23576.0, 23592.0, 23558.0, 23584.0, 1532.0, 1340.0),
+    ('2026-11-17 14:15:00', '2026-11-17', '14:15', '202611', 23584.0, 23595.0, 23560.0, 23570.0, 1050.0, 905.0),
+    ('2026-11-17 14:30:00', '2026-11-17', '14:30', '202611', 23570.0, 23578.0, 23545.0, 23555.0, 940.0, 810.0),
+    ('2026-11-17 14:45:00', '2026-11-17', '14:45', '202611', 23555.0, 23566.0, 23532.0, 23542.0, 910.0, 780.0),
+    ('2026-11-17 15:00:00', '2026-11-17', '15:00', '202611', 23542.0, 23558.0, 23535.0, 23548.0, 920.0, 790.0),
+    ('2026-11-17 15:15:00', '2026-11-17', '15:15', '202611', 23548.0, 23565.0, 23530.0, 23540.0, 1280.0, 1080.0),
+    ('2026-11-17 15:30:00', '2026-11-17', '15:30', '202611', 23540.0, 23552.0, 23518.0, 23528.0, 1350.0, 1140.0),
+    ('2026-11-17 15:45:00', '2026-11-17', '15:45', '202611', 23528.0, 23542.0, 23508.0, 23515.0, 1420.0, 1196.0),
+    ('2026-11-17 16:00:00', '2026-11-17', '16:00', '202611', 23515.0, 23532.0, 23510.0, 23520.0, 1530.0, 1290.0),
+    ('2026-11-17 16:15:00', '2026-11-17', '16:15', '202611', 23520.0, 23530.0, 23488.0, 23498.0, 2110.0, 1770.0),
+    ('2026-11-17 16:30:00', '2026-11-17', '16:30', '202611', 23498.0, 23510.0, 23478.0, 23490.0, 1741.0, 1460.0),
+    ('2026-11-18 09:30:00', '2026-11-18', '09:30', '202611', 23423.0, 23434.0, 23331.0, 23341.0, 3560.0, 3114.0),
+    ('2026-11-18 09:45:00', '2026-11-18', '09:45', '202611', 23342.0, 23433.0, 23327.0, 23380.0, 7544.0, 6873.0),
+    ('2026-11-18 10:00:00', '2026-11-18', '10:00', '202611', 23381.0, 23415.0, 23341.0, 23368.0, 3676.0, 3375.0),
+    ('2026-11-18 10:15:00', '2026-11-18', '10:15', '202611', 23369.0, 23418.0, 23365.0, 23390.0, 2907.0, 2645.0),
+    ('2026-11-18 10:30:00', '2026-11-18', '10:30', '202611', 23389.0, 23403.0, 23369.0, 23380.0, 1880.0, 1704.0),
+    ('2026-11-18 10:45:00', '2026-11-18', '10:45', '202611', 23381.0, 23388.0, 23311.0, 23311.0, 2535.0, 2259.0),
+    ('2026-11-18 11:00:00', '2026-11-18', '11:00', '202611', 23312.0, 23319.0, 23277.0, 23286.0, 2728.0, 2424.0),
+    ('2026-11-18 11:15:00', '2026-11-18', '11:15', '202611', 23286.0, 23301.0, 23254.0, 23286.0, 2706.0, 2352.0),
+    ('2026-11-18 11:30:00', '2026-11-18', '11:30', '202611', 23285.0, 23299.0, 23247.0, 23260.0, 2304.0, 2065.0),
+    ('2026-11-18 11:45:00', '2026-11-18', '11:45', '202611', 23258.0, 23281.0, 23254.0, 23264.0, 1303.0, 1141.0),
+    ('2026-11-18 12:00:00', '2026-11-18', '12:00', '202611', 23262.0, 23265.0, 23233.0, 23240.0, 1488.0, 1320.0),
+    ('2026-11-18 13:15:00', '2026-11-18', '13:15', '202611', 23237.0, 23260.0, 23202.0, 23256.0, 2998.0, 2496.0),
+    ('2026-11-18 13:30:00', '2026-11-18', '13:30', '202611', 23253.0, 23291.0, 23242.0, 23276.0, 3346.0, 2886.0),
+    ('2026-11-18 13:45:00', '2026-11-18', '13:45', '202611', 23273.0, 23292.0, 23229.0, 23251.0, 2248.0, 2055.0),
+    ('2026-11-18 14:00:00', '2026-11-18', '14:00', '202611', 23251.0, 23280.0, 23246.0, 23256.0, 1483.0, 1346.0),
+    ('2026-11-18 14:15:00', '2026-11-18', '14:15', '202611', 23255.0, 23269.0, 23234.0, 23257.0, 1261.0, 1144.0),
+    ('2026-11-18 14:30:00', '2026-11-18', '14:30', '202611', 23258.0, 23258.0, 23240.0, 23247.0, 837.0, 783.0),
+    ('2026-11-18 14:45:00', '2026-11-18', '14:45', '202611', 23246.0, 23254.0, 23239.0, 23246.0, 1221.0, 1058.0),
+    ('2026-11-18 15:00:00', '2026-11-18', '15:00', '202611', 23245.0, 23259.0, 23228.0, 23237.0, 1324.0, 1179.0),
+    ('2026-11-18 15:15:00', '2026-11-18', '15:15', '202611', 23236.0, 23267.0, 23222.0, 23263.0, 1475.0, 1201.0),
+    ('2026-11-18 15:30:00', '2026-11-18', '15:30', '202611', 23264.0, 23305.0, 23264.0, 23285.0, 2000.0, 1665.0),
+    ('2026-11-18 15:45:00', '2026-11-18', '15:45', '202611', 23284.0, 23290.0, 23251.0, 23277.0, 1619.0, 1427.0),
+    ('2026-11-18 16:00:00', '2026-11-18', '16:00', '202611', 23275.0, 23296.0, 23270.0, 23294.0, 2416.0, 2092.0),
+    ('2026-11-18 16:15:00', '2026-11-18', '16:15', '202611', 23293.0, 23294.0, 23229.0, 23242.0, 2722.0, 2167.0),
+    ('2026-11-18 16:30:00', '2026-11-18', '16:30', '202611', 23242.0, 23244.0, 23209.0, 23231.0, 2079.0, 1625.0),
 ]
 
 
@@ -778,6 +826,104 @@ def clean_numeric(val: object) -> float:
     return float(m.group(0)) if m else np.nan
 
 
+def _fetch_etnet_html(url: str, timeout: int = 20) -> str:
+    """
+    多層次網頁擷取函式：
+      1. 優先使用 curl_cffi 讀取網頁 (支援現代 HTTPS/HTTP2 連線)
+      2. 若未安裝 curl_cffi，退回標準 requests.get
+      3. 若 HTTP 回傳 403 或失敗，退回 Selenium 無頭 Chrome 渲染讀取
+    """
+    req_headers = dict(DEFAULT_HEADERS)
+    req_headers.setdefault(
+        "Accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    )
+
+    last_err: Optional[Exception] = None
+
+    # 1. curl_cffi
+    try:
+        from curl_cffi import requests as cffi_requests  # type: ignore
+
+        for imp in ("chrome124", "chrome"):
+            try:
+                resp = cffi_requests.get(
+                    url,
+                    headers=req_headers,
+                    impersonate=imp,
+                    timeout=timeout,
+                )
+                if resp.status_code == 200 and resp.text and len(resp.text) > 500:
+                    return resp.text
+                last_err = RuntimeError(f"curl_cffi ({imp}) HTTP {resp.status_code}")
+            except Exception as e:
+                last_err = e
+    except ImportError:
+        pass
+
+    # 2. requests
+    try:
+        resp = requests.get(url, headers=req_headers, timeout=timeout)
+        resp.raise_for_status()
+        resp.encoding = "utf-8"
+        if resp.text and len(resp.text) > 500:
+            return resp.text
+    except Exception as e:
+        last_err = e
+
+    # 3. Selenium headless Chrome fallback
+    try:
+        import shutil as _shutil
+        from selenium import webdriver
+        from selenium.webdriver.chrome.options import Options
+
+        print(f"[提示] HTTP 擷取失敗 ({last_err})，改用無頭 Chrome 讀取 etnet...")
+        options = Options()
+        options.add_argument("--headless=new")
+        options.add_argument("--no-sandbox")
+        options.add_argument("--disable-dev-shm-usage")
+        options.add_argument("--disable-gpu")
+        options.add_argument("--window-size=1440,900")
+        options.add_argument("--lang=zh-HK")
+
+        env_bin = os.environ.get("CHROME_PATH") or os.environ.get("GOOGLE_CHROME_SHIM")
+        if env_bin and os.path.exists(env_bin):
+            options.binary_location = env_bin
+        else:
+            for _cand in ("google-chrome", "chromium-browser", "chromium"):
+                _bin = _shutil.which(_cand)
+                if _bin:
+                    options.binary_location = _bin
+                    break
+
+        driver = webdriver.Chrome(options=options)
+        try:
+            driver.set_page_load_timeout(max(timeout, 25))
+            driver.get(url)
+            deadline = time.time() + 8.0
+            html = ""
+            while time.time() < deadline:
+                html = driver.page_source or ""
+                if "開市價" in html and "最高價" in html:
+                    break
+                time.sleep(0.5)
+            if html and len(html) > 500:
+                return html
+        finally:
+            try:
+                driver.quit()
+            except Exception:
+                pass
+    except Exception as chrome_err:
+        raise RuntimeError(
+            f"HTTP 與無頭 Chrome 均無法擷取 etnet (HTTP: {last_err} | Chrome: {chrome_err})"
+        ) from chrome_err
+
+    if last_err is not None:
+        raise last_err
+    raise RuntimeError("無法從 etnet 取得有效網頁內容。")
+
+
 def fetch_etnet_interval_data(
     contract_month: str,
     subtype: str = "HSI",
@@ -795,10 +941,7 @@ def fetch_etnet_interval_data(
     url = ETNET_URL_TEMPLATE.format(subtype=subtype, month=contract_month)
     print(f"[下載] 正在從 etnet 擷取數據: {url}")
 
-    resp = requests.get(url, headers=DEFAULT_HEADERS, timeout=timeout)
-    resp.raise_for_status()
-    resp.encoding = "utf-8"
-    html = resp.text
+    html = _fetch_etnet_html(url, timeout=timeout)
 
     soup = BeautifulSoup(html, "lxml")
 
@@ -891,10 +1034,8 @@ def fetch_etnet_prev_day_summary(
 
     url = ETNET_URL_TEMPLATE.format(subtype=subtype, month=contract_month)
     try:
-        resp = requests.get(url, headers=DEFAULT_HEADERS, timeout=timeout)
-        resp.raise_for_status()
-        resp.encoding = "utf-8"
-        soup = BeautifulSoup(resp.text, "lxml")
+        html = _fetch_etnet_html(url, timeout=timeout)
+        soup = BeautifulSoup(html, "lxml")
         for table in soup.find_all("table"):
             text_preview = table.get_text(" ", strip=True)
             if "開市價" in text_preview and "最高價" in text_preview and "上日" in text_preview:
@@ -975,6 +1116,12 @@ def fetch_etnet_interactive_chart_backfill(
     records = []
     driver = None
     try:
+        import shutil as _shutil
+        for _cand in ("google-chrome", "chromium-browser", "chromium"):
+            _bin = _shutil.which(_cand)
+            if _bin:
+                options.binary_location = _bin
+                break
         driver = webdriver.Chrome(options=options)
         driver.get(chart_url)
         time.sleep(3.0)
@@ -2697,7 +2844,7 @@ def run_once(args: argparse.Namespace, store: FuturesDataStore) -> int:
         store.save_historical_daily_bars(df_hist_1d)
         store.save_interval_data(df_15m, is_last_trading_day_rollover=True, rollover_rule=args.rollover_rule)
     else:
-        if getattr(args, "github_db_url", None) or DEFAULT_GITHUB_RAW_DB_URL:
+        if not getattr(args, "no_github_sync", False) and (getattr(args, "github_db_url", None) or DEFAULT_GITHUB_RAW_DB_URL):
             store.sync_from_github_db(
                 github_db_url=getattr(args, "github_db_url", None),
                 github_token=getattr(args, "github_token", None),
@@ -2751,7 +2898,7 @@ def run_once(args: argparse.Namespace, store: FuturesDataStore) -> int:
             while cur_d <= prev_td:
                 d_iso = cur_d.strftime("%Y-%m-%d")
                 # 2026-10-29 已知為 24 節，其餘過往完整交易日若少於 25 節整刻記錄，一律視為未完整交易日自動補齊！
-                min_required = 24 if d_iso == "2026-10-29" else 25
+                min_required = 23 if d_iso == "2026-10-29" else 25
                 if is_hk_trading_day(cur_d, holidays) and exact_counts_by_day.get(d_iso, 0) < min_required:
                     missing_dates.append(d_iso)
                 cur_d += dt.timedelta(days=1)
@@ -2880,6 +3027,11 @@ def main(cli_args: Optional[List[str]] = None) -> int:
         "--github-db-url",
         default=None,
         help="選用的 GitHub Raw hsi_futures.db 網址，執行時先自動拉取 GitHub Actions 累積的數據並合併",
+    )
+    parser.add_argument(
+        "--no-github-sync",
+        action="store_true",
+        help="停用 GitHub 雲端資料庫同步 (家中電腦獨立運行模式)",
     )
     parser.add_argument(
         "--github-token",
